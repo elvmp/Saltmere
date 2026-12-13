@@ -1,8 +1,8 @@
 # Saltmere • The Lantern House
 
-Private PC preview · 0.1.0-preview.1 · 13 December 2026
+PC preview · 0.1.0-preview.1 · 13 December 2026
 
-Download **[Saltmere-Play.zip](https://github.com/elvmp/Saltmere/releases/download/v0.1.0-preview.1/Saltmere-Play.zip)** while signed in. Extract the entire archive and open its Saltmere directory. Keep the subfolders together. The game runs locally with no Unreal Editor or AI credentials.
+Download **[Saltmere-Play.zip](https://github.com/elvmp/Saltmere/releases/download/v0.1.0-preview.1/Saltmere-Play.zip)**. Extract the entire archive and open its Saltmere directory. Keep the subfolders together. The game runs locally with no Unreal Editor or AI credentials.
 
 ## Windows x64
 
@@ -35,4 +35,4 @@ This single-player town is a visual and interaction prototype. One plant support
 
 See ASSETS.md for art sources. Keep the included engine and third-party notices with the build. Saltmere uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
 
-Private testing only. No license for the original game code has been selected. Do not redistribute this development package.
+For testing. No license for the original game code has been selected. Do not redistribute this development package.

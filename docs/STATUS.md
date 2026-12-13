@@ -1,6 +1,6 @@
 # Saltmere development status
 
-**13 December 2026 · [Private PC preview 1](https://github.com/elvmp/Saltmere/releases/tag/v0.1.0-preview.1)** · [Quick start](../PLAY.md) · [Roadmap](ROADMAP.md)
+**13 December 2026 · [PC preview 1](https://github.com/elvmp/Saltmere/releases/tag/v0.1.0-preview.1)** · [Quick start](../PLAY.md) · [Roadmap](ROADMAP.md)
 
 The most complete experience is a single-player walk through a small part of the coast. Use the separate browser game to try the story with up to five seats. Both experiences work without AI credentials. They have separate controls and state.
 

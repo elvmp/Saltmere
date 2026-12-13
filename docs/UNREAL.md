@@ -118,4 +118,4 @@ ffmpeg -framerate 24 -i Film/Frame%04d.png -c:v libx264 -crf 16 -pix_fmt yuv420p
 
 ## Source and rights
 
-The original code license is undecided. This is a private working copy with no open-source license granted yet. See [ASSETS.md](../ASSETS.md) for the CC0 sources, modifications and external engine requirements. Run `python tools/source_bundle.py` for a local ZIP using the explicit file list. Review any new third-party dependencies and select a code license before publishing.
+The original code license is undecided. No open-source license is granted yet. See [ASSETS.md](../ASSETS.md) for the CC0 sources, modifications and external engine requirements. Run `python tools/source_bundle.py` for a local ZIP using the explicit file list. Review any new third-party dependencies and select a code license before offering the project as open source.

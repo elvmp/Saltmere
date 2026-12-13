@@ -6,11 +6,11 @@ Twelve sailors came ashore. Thirteen signed the book.
 
 Saltmere is a coastal trading town in a shared world under development. The aim is to let people choose an ordinary life, an expedition, or a bit of both. Today you can explore the quay in **single-player Unreal Engine 5.9** or try the **five-seat inn story** separately in a browser.
 
-[Latest private release](https://github.com/elvmp/Saltmere/releases/tag/v0.1.0-preview.1) · [Status and test results](docs/STATUS.md) · [Story](docs/STORY.md) · [Lore](docs/LORE.md) · [Roadmap](docs/ROADMAP.md)
+[Latest preview](https://github.com/elvmp/Saltmere/releases/tag/v0.1.0-preview.1) · [Status and test results](docs/STATUS.md) · [Story](docs/STORY.md) · [Lore](docs/LORE.md) · [Roadmap](docs/ROADMAP.md)
 
 ## Play now
 
-Sign in with an account that can access this private repository. Choose a download and extract the entire ZIP into a writable directory. GitHub’s automatic source archives are for development.
+Choose a download and extract the entire ZIP into a writable directory. GitHub’s automatic source archives are for development.
 
 | Download | Windows x64 | Linux x86-64 |
 | --- | --- | --- |
@@ -68,4 +68,4 @@ python -m pip install numpy pillow
 
 Use the editor archive or generate content before opening the project in a new checkout. See the [build guide](docs/UNREAL.md) and [release checklist](docs/RELEASE.md). The browser experiment uses Node.js 24 and has its own [setup and test instructions](experiments/inn/README.md).
 
-**Private development repository.** The original code license remains undecided. The long-term goal is open development. No open-source license is granted yet. Keep Epic's engine installation, proprietary tools, player databases, private conversations, credentials and test invitations outside version control. The separate photo and film references are for visual review.
+**Licensing.** The repository is public. The original code license remains undecided. No open-source license is granted yet. Keep Epic's engine installation, proprietary tools, player databases, private conversations, credentials and test invitations outside version control. The separate photo and film references are for visual review.

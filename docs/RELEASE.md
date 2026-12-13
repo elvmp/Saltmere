@@ -1,6 +1,6 @@
 # Preparing and checking a build
 
-[Play the game](../PLAY.md) · [Unreal guide](UNREAL.md) · [Test record](STATUS.md) · [Private downloads](https://github.com/elvmp/Saltmere/releases/tag/v0.1.0-preview.1)
+[Play the game](../PLAY.md) · [Unreal guide](UNREAL.md) · [Test record](STATUS.md) · [Downloads](https://github.com/elvmp/Saltmere/releases/tag/v0.1.0-preview.1)
 
 ## Check a download
 
@@ -40,7 +40,7 @@ if ($LASTEXITCODE) { throw 'Editor build failed' }
 & "$env:UE_ROOT\Engine\Binaries\Win64\UnrealEditor.exe" $project
 ```
 
-The editor startup map is `/Game/Coast/Saltmere`. The game starts from Entry and builds the scene through the game mode and layout data. The editor archive contains 727 Unreal assets, a map and three binary layout files. The engine installation is separate. Generated files under `Content/Coast` and `Content/Layout` are ignored by Git. Back up hand edits before regeneration. Some imported assets may retain their original local import locations. Reimport using the checkout's source files.
+The editor startup map is `/Game/Coast/Saltmere`. The game starts from Entry and builds the scene through the game mode and layout data. The editor archive contains 727 Unreal assets, a map and three binary layout files. The engine installation is separate. Generated files under `Content/Coast` and `Content/Layout` are ignored by Git. Back up hand edits before regeneration. The public preview omits the developer’s Windows profile name from import identifiers. Reimport using the checkout’s source files.
 
 ### Validate the prepared map
 
@@ -76,7 +76,7 @@ Get-ChildItem -LiteralPath "$check/Saved/ReachStudy"
 
 Check the pictures as well as the log. Follow [the inn guide](../experiments/inn/README.md) for its server tests and five-client smoke test.
 
-## Assemble a private release
+## Assemble a release
 
 Use an empty output directory outside the checkout. The gallery and editable paints are historical production files. Restore `Previews/` from both gallery archives and `PaintKit/` from its archive to include them. Keep these files in the repository root beside `tools/`. To package just the game, supply only the `Play` argument.
 
@@ -88,6 +88,6 @@ python tools/inn_release.py ..\distribution
 python tools/release.py ..\distribution checksums
 ```
 
-The release packers fail if the named ZIP already exists. Review the archive lists, test from clean extractions, and compare the hosted digests before publishing inside the private repository. Never include player data, invitations, credentials or local service files. Keep third-party references separate from game assets. The private development packages require a license review before wider distribution.
+The release packers fail if the named ZIP already exists. Review the archive lists, test from clean extractions, and compare the hosted digests before publishing. Never include player data, invitations, credentials or local service files. Keep third-party references separate from game assets. Review licenses before redistributing any of the development packages.
 
 For a local snapshot of the source and research, run `python tools/source_bundle.py`. Update its allowlist when adding files. The generated snapshot includes its own file checksums and omits the optional archives.
