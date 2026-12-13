@@ -52,7 +52,11 @@ files += [
     "docs/research/social-worlds.md",
     "docs/research/story-research.md",
     "docs/research/world-brief.md",
+    "docs/screens/Linux-Contact.png",
+    "docs/screens/Linux-Hands.png",
+    "docs/screens/Linux-Plant.png",
     "docs/screens/Linux-Proton.png",
+    "docs/screens/Linux-Returned.png",
     "docs/screens/Linux-Quay.png",
     "docs/screens/Quay.png",
     "docs/screens/Walk.png",
@@ -74,6 +78,7 @@ files += [
     "experiments/inn/test/play.mjs",
     "experiments/inn/test/server.test.js",
     "play-linux.sh",
+    "tools/check_editor.py",
     "tools/inn_release.py",
     "tools/release.py"
 ]

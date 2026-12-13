@@ -20,11 +20,13 @@ The most complete experience is a single-player walk through a small part of the
 | Environment | Result |
 | --- | --- |
 | Windows x64 | Unreal game and editor targets built. All 51 files in the extracted play archive matched their inputs. The extracted Win64 game ran the 16-step interaction test with graphics enabled in offscreen DirectX 11 mode. All checks passed and it wrote images of the walk, arm and hand views, contact and return. |
-| Ubuntu 24.04 x86-64 under WSL2 | The GE-Proton launcher passed the 16-step control test with graphics disabled. Separate low-resolution software rendering captured the quay and leaf using additional test-only libraries. It ran too slowly to judge playability. [Linux evidence and limitations](LINUX.md). |
+| Ubuntu 24.04 x86-64 under WSL2 | The GE-Proton launcher passed the 16-step test with graphics disabled. An independent run with software rendering passed the same 16 checks and produced all 16 images. This required additional test-only libraries at 384 × 216 and was too slow for interactive play. [Linux evidence and limitations](LINUX.md). |
 | Inn on Windows and Ubuntu | Four server tests passed on each platform, including 100 simultaneous booking races per run. Both packaged Node runtimes served the local experience. The browser smoke test on Windows exercised five isolated Chrome clients. |
 | Release files | Each ZIP passed a CRC check. The six archives have SHA-256 digests in the release. [Verification and build steps](RELEASE.md). |
 
-The prepared editor archive contains the map and its imported resources. A fresh editor installation using only the archive has yet to be tested. The Linux 3D option uses the Windows game through Proton. Native Linux Unreal binaries and a real Linux GPU performance test remain outstanding.
+The Unreal 5.9 editor commandlet loaded the extracted map, 727 assets and six cameras in a separate project directory with the prebuilt C++ module and three layout files. The [editor test](../tools/check_editor.py) also passed in the development checkout. This tested the archive with the installed engine. Installing the engine and rebuilding the toolchain on a second machine remain untested.
+
+The Linux 3D option uses the Windows game through Proton. Native Linux Unreal binaries and a real Linux GPU performance test remain outstanding.
 
 ## Scope of the next trial
 

@@ -12,12 +12,20 @@ On 13 December 2026 the test environment was Ubuntu 24.04 x86-64 under WSL2. It 
 
 - The inn ran its four server tests on Ubuntu. The packaged Linux Node process served the UI, font and illustration over loopback.
 - The extracted Unreal launcher used GE-Proton 11-18 with graphics disabled for a 16-step control test. All steps including interaction, release, cancellation, hints and return passed. This exercises game logic only.
-- An independent DirectX 11 render under GE-Proton produced the [leaf frame](screens/Linux-Proton.png) and a [quay frame](screens/Linux-Quay.png). It required DXVK 1.10.3, a newer Mesa software renderer and reduced settings specific to this machine. This proves that the game rendered in this environment. It was far too slow for interactive play.
+- A separate DirectX 11 run under GE-Proton passed the same 16 checks with rendering enabled, including the return to walking, cancellation, hint toggle and fixed view. It saved all 16 frames. A fixed leaf study also rendered. Both required DXVK 1.10.3, a newer Mesa software renderer and reduced settings specific to this machine. Rendering was far too slow for interactive play.
 - The Steam and umu paths on physical Linux gaming hardware remain unverified. There is no native Linux Unreal executable in this release. The installed Unreal toolchain was Windows-only.
 
 | Quay | Leaf |
 | --- | --- |
 | ![Low-resolution Ubuntu control check](screens/Linux-Quay.png) | ![Low-resolution Ubuntu render check](screens/Linux-Proton.png) |
+
+The following frames come from the separate rendered input test. They show the hands, the touch prompt on the plant, finger contact and the restored camera. The edges and skin have visible artifacts at this resolution. Use the Windows 4K gallery for judging materials.
+
+| Hand inspection | Approach |
+| --- | --- |
+| ![Hands on Linux](screens/Linux-Hands.png) | ![Target plant on Linux](screens/Linux-Plant.png) |
+| Leaf contact | Returned to walking |
+| ![Contact on Linux](screens/Linux-Contact.png) | ![Return on Linux](screens/Linux-Returned.png) |
 
 ### Reproduce a logic check
 
@@ -58,5 +66,7 @@ ulimit -s 65536
   -LeafStudy=2.7083 \
   '-ExecCmds=sg.ViewDistanceQuality 0,sg.PostProcessQuality 0,sg.ShadowQuality 0,sg.GlobalIlluminationQuality 0,sg.ReflectionQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0,r.ScreenPercentage 50,r.Streaming.PoolSize 512,r.SkyLight.RealTimeReflectionCapture 0'
 ```
+
+For the rendered control sequence replace `-LeafStudy=2.7083` with `-ReachTest` and change `r.ScreenPercentage 50` to `r.ScreenPercentage 40`. Expect a long wait on a CPU. Use a fresh writable output directory for each run.
 
 The shot exits after capture. A useful desktop test should use the normal GPU route, walk around with a mouse and keyboard, try the interaction and report the GPU, driver, runtime, resolution, frame times and any missing materials.

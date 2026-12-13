@@ -42,6 +42,18 @@ if ($LASTEXITCODE) { throw 'Editor build failed' }
 
 The editor startup map is `/Game/Coast/Saltmere`. The game starts from Entry and builds the scene through the game mode and layout data. The editor archive contains 727 Unreal assets, a map and three binary layout files. The engine installation is separate. Generated files under `Content/Coast` and `Content/Layout` are ignored by Git. Back up hand edits before regeneration. Some imported assets may retain their original local import locations. Reimport using the checkout's source files.
 
+### Validate the prepared map
+
+With the editor closed, use the built module and project path from above. This loads every imported asset, the native scene actor and the cameras, and checks for all three layouts. The counts in [the test](../tools/check_editor.py) apply to this tag.
+
+```powershell
+$script = (Resolve-Path .\tools\check_editor.py).Path
+& "$env:UE_ROOT\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" $project -run=pythonscript "-script=$script" -nullrhi -NoShaderCompile -unattended -nop4 -NoSound -nosplash -stdout -FullStdOutLogOutput
+if ($LASTEXITCODE) { throw 'Editor content test failed' }
+```
+
+Look for `Saltmere archive verified with 727 assets, 3 layouts and 6 view cameras`. This check can run without drawing any frames.
+
 ## Regenerate from source
 
 On a clean checkout use Python 3.11 or later with NumPy and Pillow. Check [the build guide](UNREAL.md) for graphics requirements. All game art inputs are included in Git. The ArmorPaint exports are ready to use.
